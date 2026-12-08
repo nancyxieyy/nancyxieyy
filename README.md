@@ -67,3 +67,13 @@
 
 - BSc Computer Science @ Queen's University Belfast
 - MSc Robotics @ University of Bristol
+
+## 🌱 Currently exploring
+
+AI agents, AIGC and tools that help people make things.
+
+## 📫 Get in touch
+
+<p>
+  <a href="mailto:nancy_xieyy@icloud.com"><img src="https://img.shields.io/badge/Email-nancy__xieyy%40icloud.com-0A84FF?style=for-the-badge&logo=icloud&logoColor=white" alt="Email nancy_xieyy@icloud.com" /></a>
+</p>
